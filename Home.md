@@ -36,11 +36,17 @@ The data can be saved in any directory and is recommended to save in Acycle “d
 The Acycle software contains the following functions.
 
 File (Save AC.fig; Open *.fig File; Open Working Directory)
+
 Edit (New Folder; New Text File, Rename; Cut; Copy; Paste; Delete)
+
 Plot (Plot; Plot PLUS; Plot Standardized; Plot Swap Axis; Sampling Rate; Data Distribution)
+
 Basic Series (Insolation; Astronomical Solution; LR04 Stack; Sine Wave; White Noise; Red Noise)
+
 Math (Sorting & Unique; Select Parts; Merge Series; Add Gaps; Remove Parts; Remove Peaks; Interpolation; Smoothing; Standardize; Principal Component; Log-transform; First Difference; Simple Function)
+
 Time series (Prewhitening; Spectral Analysis; Evolutionary Spectral Analysis; Filtering; Build Age Model; Age Scale; Sedimentary Rate to Age Model; Power Decomposition Analysis; DYNOT; ρ1 method; Correlation Coefficient; Evolutionary Correlation Coefficient; Track Sedimentation Rates)
+
 Help (Readme; Manuals; Find Updates; Copyright; Contact)
 
 
