@@ -1,4 +1,4 @@
-![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_256.png)
+![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_128.png)
 
 # Acycle v1.0: time-series analysis software for paleoclimate research and education
 
