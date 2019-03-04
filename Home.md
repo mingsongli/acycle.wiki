@@ -1,3 +1,4 @@
+![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_256.png)
 
 # Acycle v1.0: time-series analysis software for paleoclimate research and education
 
@@ -15,4 +16,6 @@ Acycle provides for detrending with multiple options to track and remove secular
 
 Acycle runs in the MATLAB environment or as stand-alone software on Windows and Macintosh OS X, and is open-source software.
 
-![logo](https://d.pr/i/ZHFoMX)
+
+![gui](https://github.com/mingsongli/acycleFig/blob/master/Fig.1-GUI.jpg)
+
