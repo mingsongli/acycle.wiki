@@ -9,12 +9,12 @@
     * [3.5 Windows version](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#35-windows-version)
     * [3.6 Data requirement](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#36-data-requirement)
 
-* [4. Graphical User Interface](https://github.com/mingsongli/acycle/wiki/4.1-Functions-and-GUI)
+* [4. Graphical User Interface](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface)
 
-    * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.1-Functions-and-GUI)
-    * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.2-File)
-    * [4.3 Edit](https://github.com/mingsongli/acycle/wiki/4.3-Edit)
-    * [4.4 Plot](https://github.com/mingsongli/acycle/wiki/4.4-Plot)
+    * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#41-functions-and-gui)
+    * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#42-file)
+    * [4.3 Edit](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#43-edit)
+    * [4.4 Plot](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#44-plot)
     * [4.5 Basic Series](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series)
 
       * [Insolation](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#insolation)
