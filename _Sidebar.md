@@ -1,5 +1,3 @@
-## 1. Home
-
 * [1. Copyright](https://github.com/mingsongli/acycle/wiki/1.--Copyrights)
 * [2. References](https://github.com/mingsongli/acycle/wiki/2.--References)
 * [3. Getting Started](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started)
@@ -11,7 +9,7 @@
     * [3.5 Windows version](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#35-windows-version)
     * [3.6 Data requirement](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#36-data-requirement)
 
-* [4. Graphical User Interface]()
+* [4. Graphical User Interface](https://github.com/mingsongli/acycle/wiki/4.1-Functions-and-GUI)
 
     * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.1-Functions-and-GUI)
     * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.2-File)
@@ -21,11 +19,11 @@
 
       * [Insolation](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#insolation)
       * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#astronomical-solution)
-       * [LR04 stack](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#lr04-stack)
-        * [Sine wave](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#sine-wave)
+      * [LR04 stack](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#lr04-stack)
+      * [Sine wave](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#sine-wave)
       * [White noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#white-noise)
-       * [Red noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#red-noise)
-        * [Examples](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#examples)
+      * [Red noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#red-noise)
+      * [Examples](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#examples)
 
     * [4.6 Math](https://github.com/mingsongli/acycle/wiki/4.6-Math)
 
