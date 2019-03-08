@@ -65,8 +65,8 @@
 
 ## Communication
 
-[**FAQ**](https://github.com/mingsongli/acycle/wiki/Frequently-Asked-Questions)
+[**FAQ**](https://github.com/mingsongli/acycle/wiki/Frequently-Asked-Questions) <br>
 [**Examples**](https://github.com/mingsongli/acycle/wiki/Examples) <br>
-* [#1 Insolation](https://github.com/mingsongli/acycle/wiki/Examples#example-1-insolation)
-* [#2 Astronomical solution](https://github.com/mingsongli/acycle/wiki/Examples#example-2-la2004-astronomical-solution-etp)
-* [#3 Wayao Triassic](https://github.com/mingsongli/acycle/wiki/Examples#example-3-carnian-cyclostratigraphy)
+* [Insolation](https://github.com/mingsongli/acycle/wiki/Examples#example-1-insolation)
+* [Astronomical solution](https://github.com/mingsongli/acycle/wiki/Examples#example-2-la2004-astronomical-solution-etp)
+* [Wayao Triassic](https://github.com/mingsongli/acycle/wiki/Examples#example-3-carnian-cyclostratigraphy)
