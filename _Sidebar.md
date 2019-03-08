@@ -60,18 +60,9 @@
     * [eTimeOpt](https://github.com/mingsongli/acycle/wiki/4.7.15-eTimeOpt)
 
 * [4.8 Help](https://github.com/mingsongli/acycle/wiki/4.8-Help)
-    * [Change Log](https://github.com/mingsongli/acycle/wiki/4.8-Help#readme)
-    * [Manuals](https://github.com/mingsongli/acycle/wiki/4.8-Help#manual)
-    * [Find updates](https://github.com/mingsongli/acycle/wiki/4.8-Help#find-updates)
 * [4.9 Mini-robot](https://github.com/mingsongli/acycle/wiki/4.9-Mini-robot)
 
 [5. DYNOT model description](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit)
-
-* [Data format](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit#51-data-format)
-* [Startup](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit#52-startup)
-* [Settings](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit#53-settings)
-* [Running the model](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit#54-running-the-dynot-model)
-* [Output files](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit#55-output-files)
 
 ## Communication
 
