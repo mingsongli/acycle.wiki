@@ -7,6 +7,7 @@
 * [3.4 Mac version](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#34-mac-version)
 * [3.5 Windows version](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#35-windows-version)
 * [3.6 Data requirement](https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#36-data-requirement)
+
 [4. Graphical User Interface](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface)
 * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#41-functions-and-gui)
 * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#42-file)
