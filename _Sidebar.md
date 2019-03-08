@@ -53,7 +53,7 @@
     * [Age scale](https://github.com/mingsongli/acycle/wiki/4.7.8-Age-Scale)
     * [Sedimentation rate to age model](https://github.com/mingsongli/acycle/wiki/4.7.9-Sedimentary-Rate-to-Age-Model)
     * [Power decomposition analysis](https://github.com/mingsongli/acycle/wiki/4.7.10-Power-Decomposition-Analysis)
-    * [Sedimentary noise model](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-(DYNOT))
+    * [Sedimentary noise model](https://github.com/mingsongli/acycle/wiki/4.7.11-Sedimentary-noise-model)
     * [Correlation coefficient (COCO)](https://github.com/mingsongli/acycle/wiki/4.7.12-Correlation-Coefficient-(COCO))
     * [Evolutionary COCO (eCOCO)](https://github.com/mingsongli/acycle/wiki/4.7.13-Evolutionary-Correlation-Coefficient-(eCOCO))
     * [TimeOpt](https://github.com/mingsongli/acycle/wiki/4.7.14-TimeOpt)
