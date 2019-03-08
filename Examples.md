@@ -103,8 +103,8 @@ You will have:
 
 Since the data is not in ascending order. Here we’ll need sort data first.
 
-![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-preprocess-set.png)
 ![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-preprocess.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-preprocess-set.png)
 
 ### Step 3: Detrending
 
@@ -168,7 +168,7 @@ Zhang, Y., Li, M., Ogg, J.G., Montgomery, P., Huang, C., Chen, Z.-Q., Shi, Z., E
 
 ### Step 1. Load Data
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.menu.png)
 
 Select:  Acycle main window: **Basic Series** --> **Examples** -->
  **Late Triassic Wayao gamma ray**.
@@ -180,18 +180,14 @@ Left click to select the data file and select **Plot** --> **Plot**
 to plot the data. Double click the data file to see the accepted format
 of **Acycle** software.
 
-
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.data.png)
 
 ## Step 2. Data Preparation
 Acycle includes several toolboxes to facilitate data preparation. <br>
 Users can sort data in ascending order. <br>
 Two or more values for the same time (or depth) may be averaged with the "**Unique**" function.
 
-![]()
-
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.dataprocess.png)
 
 ### Step 3. Interpolation
 Stratigraphic depth or time series are typically irregularly spaced
@@ -202,25 +198,18 @@ This necessitates interpolation to generate uniformly spaced time (or depth) ser
 
 Select **Plot** --> **Sampling Rate**
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.samplerate.png)
 
 You’ll see the sampling intervals of gamma ray data are irregularly spaced
 with a median of `0.3333` and mean of `0.35341` (right up corner of figures below).
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.interp.set.png)
 
 **Math** --> **Interpolation** (or `Ctrl + I`).
 
-![]()
-
-![]()
-
-
 Then type the new sampling rate to interpolate.
 
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.interp.set2.png)
 
 I use a `0.33` m as a new sampling rate,
 Acycle will generate a uniformly-spaced file entitled:
@@ -234,9 +223,11 @@ power spectral analysis to ensure that data variability oscillates about
 a zero mean, and to avoid power leakage from very low-frequency components
 into higher frequencies of the spectrum.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.detrend.menu.png)
 
 Select the text file; then select **Timeseries** --> **Detrending** (or `CTRL + T`).
+
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.detrend.set.png)
 
 In the pop-up window, select **window size**, **detrending method**.
 
@@ -244,7 +235,6 @@ Then click `OK` to see the various trending.
 
 Don’t close “**Acycle: Detrending**” window or “**New figure**” window.
 Now change `window size` in the left panel, you will see the response in the right panel.
-
 
 You will need to "**Select & Save detrending Model**".
 
@@ -255,16 +245,14 @@ The Acycle main window now displays an
 “`Example-WayaoCarnianGR0-rsp0.33-80-LOWESS.txt`”
 detrended file and a “`***-LOWESStrend.txt`” trend file.
 
-
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.detrend.data.png)
 
 ### Step 5. Power spectral analysis
 Power spectral analysis has become a cornerstone in paleoclimatology and cyclostratigraphy. Power spectral analysis evaluates the distribution of time series variance (power) as a function of frequency. The primary use of power spectral analysis is for the recognition of periodic or quasi-periodic components in a data series
 
 Select the `detrended file` and choose “**TimeSeries**” --> “**Spectral Analysis**” menu
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.spectral.png)
 
 Then choose `Multi-taper method (MTM)` with robust AR (1) red noise models.
 
@@ -275,9 +263,8 @@ Use the following setting:
 - Testing with a `robust AR1` red noise model, then (right panel) using
 a `20%` median smoothing window and fitting to a `log` power of spectrum power.
 
-![]()
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.spectral.set.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.spectral.robust.png)
 
 You will have the MTM power spectrum with red noise models.
 
@@ -285,7 +272,7 @@ Remember the period of a given cycle (frequency peak) is 1/frequency.
 For example, the highest frequency peak (middle value) is `0.02951` cycles/m.
 The corresponding cycle is `1/0.02951` = `33.9` m.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.spectral.result.png)
 
 _2π MTM power spectrum of the gamma ray series is shown with
 `20%` median-smoothed spectrum, background AR(1) model,
@@ -296,7 +283,7 @@ and 90%, 95%, 99%,  and 99.9% confidence levels._
 ### Step 6. Evolutionary power spectral analysis
 Select data and then select “**TimeSeries**” --> "**Evolutionary Spectral Analysis**" menu
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.evofft.menu.png)
 
 Use the following settings.
 - A sliding window of `40` m
@@ -311,16 +298,16 @@ A `1.5-2` times of `33.9` m is good enough.
 - Flip Y-axis: because the first column of this data is increasing upward.
 Then click ok to show results.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.evofft.set.png)
 
+_This figure tells me the dominated cycles of `~34` m is stable in
+frequency (period). Therefore, the sedimentation rate is probably not
+variable (too much)_
 
 > Don’t close these two windows. <br>
 > Now, you may change `frequency limit`, `flip Y-axis`,
 change `colormap` to change the left window.
 
-_This figure tells me the dominated cycles of `~34` m is stable in
-frequency (period). Therefore, the sedimentation rate is probably not
-variable (too much)._
 
 ### Step 7. Correlation coefficient
 
@@ -328,7 +315,7 @@ To estimate the optimal sedimentation rate.
 
 Select the detrended data, then click “**Timeseries**” --> "**Correlation coefficient**" menu.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.coco.menu.png)
 
 - Tell COCO the **middle age** of your data (~`235` Ma).
 > - It doesn’t matter if this age has an uncertainty,
@@ -345,27 +332,22 @@ an uncertainty less than 2-5 Myr can be okay.
 (too many peaks in power spectrum of the data),
 `Split series` may use `2` or `3`.
 
-![]()
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.coco.step1.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.coco.step3.png)
 
 You will have the following figure and a log file saving all settings:
 > It tells the most likely sedimentation rate is ~10 cm/kyr, with a significance level of 0.1%. All seven orbital parameters are used in the estimation.
 
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.coco.result.png)
 
-![]()
-
-![]()
-
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.coco.savedata.png)
 
 Now using a 45 m window eCOCO analysis to track variable sedimentation rate.
 
 
-![]()
-![]()
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.ecoco1.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.ecoco2.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.ecoco.result.png)
 
 ### Step 8. Filtering
 
@@ -373,21 +355,20 @@ Filters are also essential tools to aid in the isolation of specific frequency c
 
 Select data, then “**Timeseries**” --> "**Filtering**" menu
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.filter.png)
 
 In the pop-up window
 Select the `center frequency` and `low frequency`.
 
 Then select the `Gaussian` method. And “`save data`” button.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.filter.set.png)
 
 You will see the filtered series and data in the Acycle main window.
 
 
-![]()
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.filter.plot.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.filter.data.png)
 
 
 ### Step 9. Age model and tuning
@@ -402,26 +383,23 @@ Select “`Example-WayaoCarnianGR0-rsp0.33-80-LOWESS-gaus-0.028+-0.006.txt`”
 And then select "**Timeseries**" --> "**Build Age Model**" menu
 
 
-![]()
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.agemodel.menu.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.agemodel.set.png)
 
 Click OK, you will have an `Age Model` file: <br>
 `Example-WayaoCarnianGR0-rsp0.33-80-LOWESS-gaus-0.028+-0.006-agemod-405-max.txt`
 
 Then, select "**Timeseries**" --> "**Age Scale**" menu
 
-Select the aobve `age model` file, and select files to be tuned, click "**OK**" button.
+Select the above `age model` file, and select files to be tuned, click "**OK**" button.
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.agescale.png)
 
 Tuned data will be ready.
 “`Example-WayaoCarnianGR0-TD-Example-WayaoCarnianGR0-rsp0.33-80-LOWESS-gaus-0.028+-0.006-agemod-405-max.txt`”
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.3.wayao.agescale.tuning.png)
 
 ### Step 10. Repeat steps.
 
-You can repeat Steps 3-6 and Step 8.
+You can repeat `Steps 3-6` and `Step 8`.
