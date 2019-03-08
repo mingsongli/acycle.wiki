@@ -62,8 +62,6 @@
 * [4.8 Help](https://github.com/mingsongli/acycle/wiki/4.8-Help)
 * [4.9 Mini-robot](https://github.com/mingsongli/acycle/wiki/4.9-Mini-robot)
 
-[5. DYNOT model description](https://github.com/mingsongli/acycle/wiki/4.7.11-Dynamic-noise-after-orbital-tuning-%28DYNOT%29/_edit)
-
 ## Communication
 
 * [FAQ](https://github.com/mingsongli/acycle/wiki/Frequently-Asked-Questions)
