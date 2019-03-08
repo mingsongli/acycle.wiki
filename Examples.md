@@ -92,78 +92,60 @@ fast Fourier transform (blue arrows)._
 
 ### Step 1: Load data
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-load.png)
 
 You will have:
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-data.png)
 
 
 ### Step 2: Data pre-processing
 
 Since the data is not in ascending order. Here we’ll need sort data first.
 
-![]()
-
-![]()
-
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-preprocess-set.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-preprocess.png)
 
 ### Step 3: Detrending
 
 Remove the mean value of the insolation series.
 
-
-![]()
-
-
-![]()
-
-
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-detrend.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-detrend-result.png)
 
 
 ### Step 4: Power Spectral Analysis
 
 Using the following settings:
 
-_Seven peaks in the 2π (Number of tapers) MTM (multi-taper method) power spectrum are 405 kyr, 125 kyr, 95 kyr, 41 kyr, 23.7 kyr, 22.4 kyr, and 19.0 kyr._
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-spectrum.set.png)
 
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-spectrum.result.png)
 
-![]()
-
-
-![]()
-
-
+_Seven peaks in the 2π (Number of tapers) MTM (multi-taper method) power spectrum are 405 kyr, 125 kyr, 95 kyr, 41 kyr, 23.7 kyr, 22.4 kyr, and 19.0 kyr_
 
 ### Step 5: Evolutionary Spectral Analysis
 
-![]()
 
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-evofft.set.png)
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-evofft.set2.png)
 
-
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-evofft.result.png)
 
 _This series is dominated by 405 kyr long eccentricity, ~100 kyr short eccentricity, 41 kyr obliquity, 22 kyr and 19 kyr precession cycles._
 
 ### Step 6: Wavelet transform
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-wavelet.set.png)
 
 Using the following settings:
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-wavelet.set1.png)
 
-
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.2.la04-wavelet.result.png)
 
 _Seven peaks in the 2π (Number of tapers) MTM (multi-taper method) power spectrum are 405 kyr, 125 kyr, 95 kyr, 41 kyr, 23.7 kyr, 22.4 kyr, and 19.0 kyr.
-
-
 
 ## Example #3: Carnian cyclostratigraphy
 
