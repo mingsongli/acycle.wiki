@@ -11,22 +11,20 @@
 
 * [4. Graphical User Interface](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface)
 
-    * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#41-functions-and-gui)
-    * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#42-file)
-    * [4.3 Edit](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#43-edit)
-    * [4.4 Plot](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#44-plot)
-    * [4.5 Basic Series](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series)
-
-      * [Insolation](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#insolation)
-      * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#astronomical-solution)
-      * [LR04 stack](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#lr04-stack)
-      * [Sine wave](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#sine-wave)
-      * [White noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#white-noise)
-      * [Red noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#red-noise)
-      * [Examples](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#examples)
+        * [4.1 Functions and GUI](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#41-functions-and-gui)
+        * [4.2 File](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#42-file)
+        * [4.3 Edit](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#43-edit)
+        * [4.4 Plot](https://github.com/mingsongli/acycle/wiki/4.-Graphical-User-Interface#44-plot)
+        * [4.5 Basic Series](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series)
+          * [Insolation](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#insolation)
+          * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#astronomical-solution)
+          * [LR04 stack](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#lr04-stack)
+          * [Sine wave](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#sine-wave)
+          * [White noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#white-noise)
+          * [Red noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#red-noise)
+          * [Examples](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#examples)
 
     * [4.6 Math](https://github.com/mingsongli/acycle/wiki/4.6-Math)
-
         * [Sort/Unique/Delete-empty](https://github.com/mingsongli/acycle/wiki/4.6-Math#sortuniquedelete-empty)
         * [Interpolation](https://github.com/mingsongli/acycle/wiki/4.6-Math#interpolation)
         * [Select Parts](https://github.com/mingsongli/acycle/wiki/4.6-Math#select-parts)
@@ -46,8 +44,7 @@
         * [Image](https://github.com/mingsongli/acycle/wiki/4.6-Math#image)
         * [Plot Digitizer](https://github.com/mingsongli/acycle/wiki/4.6-Math#plot-digitizer)
 
-    * [4.7 Time series]()
-
+    * [4.7 Time series](https://github.com/mingsongli/acycle/wiki/4.7.1-Detrending)
         * [Detrending](https://github.com/mingsongli/acycle/wiki/4.7.1-Detrending)
         * [Prewhitening](https://github.com/mingsongli/acycle/wiki/4.7.2-Prewhitening)
         * [Spectral analysis](https://github.com/mingsongli/acycle/wiki/4.7.3-Spectral-Analysis)
