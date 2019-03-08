@@ -18,56 +18,56 @@
 
 ### Step 1: Load data
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.loaddata.png)
 
 You will have the following data and figure.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.data.png)
 
 
 ### Step 2: Data pre-processing
 
-![]()
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.dataprocess.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.dataprocess.set.png)
 
  Since the data is not in ascending order. Here we’ll need sort data first.
 
 ### Step 3: Detrending
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.detrend.png)
 
 Remove the mean value of the insolation series.
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.detrend-result.png)
 
 You will have:
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.detrendData.png)
 
 
 ### Step 4: Power Spectral Analysis
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.spectrum.png)
 
 Using the following settings:
 
-![]()
-
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.spectrum.set.png)
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.spectrum.results.png)
 _Three peaks in the 2π (Number of tapers) MTM (multi-taper method) power spectrum are `1/0.04218` = `23.7` kyr, `1/0.04468` = `22.4` kyr,
  and `1/0.05267` = `19.0` kyr._
 
 ### Step 5: Evolutionary Spectral Analysis
 
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.evofft-menu.png)
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.evofft-set.png)
 
 _This series is dominated by precession cycles.
 And clearly `405`-kyr modulation can be seen in the evolutionary
 fast Fourier transform (blue arrows)._
 
-![]()
+![](https://github.com/mingsongli/acycleFig/blob/master/chapter6/6.1.evofft-out.png)
 
 
 ## Example #2: La2004 astronomical solution (ETP)
