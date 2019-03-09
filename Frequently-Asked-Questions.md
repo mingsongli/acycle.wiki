@@ -5,7 +5,7 @@
 
 ![](https://github.com/mingsongli/acycleFig/blob/master/chapter3/3.6dir.png)
 
-- For example, you may change the working directory to a folder entitled "data" in one of your root directories (D: or C: disk).
+- You may change the working directory to a folder entitled "data" in one of your root directories (D: or C: disk), and rename the text file following tips above.
 
 ##
 ## 2. How to set the MatLab Runtime environment variable DYLD_LIBRARY_PATH?
