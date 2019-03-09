@@ -65,7 +65,7 @@
 
 ## Communication
 
-[**FAQ**](https://github.com/mingsongli/acycle/wiki/Frequently-Asked-Questions) <br>
+[**Frequently Asked Questions**](https://github.com/mingsongli/acycle/wiki/Frequently-Asked-Questions) <br>
 [**Examples**](https://github.com/mingsongli/acycle/wiki/Examples) <br>
 * [Insolation](https://github.com/mingsongli/acycle/wiki/Examples#example-1-insolation)
 * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/Examples#example-2-la2004-astronomical-solution-etp)
