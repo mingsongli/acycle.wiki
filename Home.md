@@ -8,14 +8,35 @@
 > * Acycle includes models for sedimentary noise and sedimentation rate
 > * A fully implemented graphical user interface facilitates operator use
 
-Recognition and interpretation of paleoclimate signals in sedimentary proxy datasets are time consuming and subjective. Acycle is a comprehensive and easy-to-use software package for time series analysis in paleoclimate research and education.
+---
+## What they say
 
-It is designed to speed paleoclimate time series analysis, especially cyclostratigraphy, and to provide objective methods for estimating astrochronology. 
+* **Dr. James Ogg** (Professor of DEPT. EARTH ,ATMOS. & PLANET. SCI., Purdue University, USA):
 
-Acycle provides for detrending with multiple options to track and remove secular trends. A selection of power spectral analysis methodologies is offered for the detection of periodic signals. Many of the functions are specific to cyclostratigraphy and astrochronology that are not found in standard statistical packages. A specialized function is provided to assess the astronomical (Milankovitch) forcing of paleoclimate series and search for the most likely sedimentation rate by evaluating the correlation coefficient between power spectra of an astronomical solution and sedimentary proxy data. Sedimentary noise modeling (for past sea-level changes) is also provided in Acycle. 
+    > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."
 
-Acycle runs in the MATLAB environment or as stand-alone software on Windows and Macintosh OS X, and is open-source software.
+* **Dr. Paul E. Olsen** (Arthur Storke Memorial Professor of Earth and Environmental Sciences of **Columbia University**; Member, National Academy of Sciences of the USA):
 
+    > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
+
+* **Dr. Marco Franceschi** (Professor of Department of Geosciences, University of Padova, Italy):
+
+    > Dr. Li’s software is being immensely valuable to my work. Some of the stratigraphic series I am studying display a prominent cyclicity, but were deposited in contexts characterized by relevant changes in sedimentation rates and often lack accurate geochronological constraints. _**Acycle**_ has been designed specifically for dealing with similar cases, by tackling them with a rigorous statistical approach, and therefore is providing an invaluable tool for their investigation.
+    
+* **Dr. Xu Yao** (Professor of School of Earth Sciences, Lanzhou University, China)
+    > I am working on cyclostratigraphy and paleoclimate study of ancient strata and rocks (270 million years ago) with assistance from _**Acycle**_ software. I also introduced this software to my colleagues whose research areas are paleoclimate implications of Quaternary loess (several thousand years ago). My colleagues have given me really good feedbacks about _**Acycle**_ software. 
+    
+* **Dr. Christian Zeeden** (IMCCE, Observatoire de Paris, France):
+    > Dr. Li’s software is novel and valuable in this context, especially because it facilitates the easy application of otherwise complex calculations.
+  
+* **A professor of University of Zaragoza in Spain**:
+    > Thank you very much and congratulations for the _**acycle**_ software. I am using it and it is very very useful
+and interesting.
+
+* **A professor of University of Copenhagen in Denmark**:
+    > I’ve been playing a lot with the excellent _**Acycle**_ package for Matlab that Mingsong developed. Congratulations, this is a very nice interface that simplifies a lot our work and makes it truly faster to analyse a time-series.
+
+---
 
 ![gui](https://github.com/mingsongli/acycleFig/blob/master/Fig.1-GUI.jpg)
 
