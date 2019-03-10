@@ -1,6 +1,6 @@
 ![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_1024-git.gif)
 
-### Acycle v1.0: time-series analysis software for paleoclimate research and education
+### Acycle v1.0.1: time-series analysis software for paleoclimate research and education
 
 > Highlights
 > * Acycle is signal processing software for paleoclimate research and education
