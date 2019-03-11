@@ -43,3 +43,8 @@ and interesting."
 
 ![gui](https://github.com/mingsongli/acycleFig/blob/master/Fig.1-GUI.jpg)
 
+![structure](https://github.com/mingsongli/acycleFig/blob/master/Fig.2-design-201902.jpg)
+
+![flowchart](https://github.com/mingsongli/acycleFig/blob/master/acycle-flowchart.svg)
+
+_Flowchart_
