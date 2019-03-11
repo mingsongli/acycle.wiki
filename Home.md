@@ -19,7 +19,7 @@
 
     > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
 
-* **Dr. Arsenio Muñoz de la Peña** (Professor, University of Zaragoza in Spain):
+* **Dr. Arsenio Muñoz de la Peña** (Professor, University of Zaragoza, Spain):
 
     > "Thank you very much and congratulations for the _**acycle**_ software. I am using it and it is very very useful
 and interesting."
