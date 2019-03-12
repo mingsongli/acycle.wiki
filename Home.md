@@ -48,3 +48,23 @@ and interesting."
 ![flowchart](https://github.com/mingsongli/acycleFig/blob/master/acycle-flowchart.svg)
 
 _Flowchart_
+
+## Typical procedures
+
+The identification of potential astronomical signals in paleoclimate data series using _Acycle_ involves the following steps: 
+
+1. Users must formulate the data in an input format accepted by _Acycle_. 
+2. Original data may need sorting, removing empty values, or averaging multiple values assigned to the same depth (time). 
+3. The data must be interpolated to a uniform sampling interval.
+4. Detrending is usually useful.
+5. Power spectral analysis is used to identify dominant frequencies. Fitting a red noise model to the background spectrum can help to determine which spectral peaks are significantly different from noise.
+6. Users may need evolutionary power spectral analysis for inspecting changes in frequency patterns through the data series. 
+7. A method that applies a correlation coefficient approach jointly determines optimal sedimentation rate and tests the null hypothesis that no Milankovitch frequency is present in the data. 
+8. Based on the wavelengths (stratigraphic thicknesses) of prominent cycles in a stratigraphic data series, and an assumed sedimentation rate, filtering tools may be applied to isolate specific frequency bands. 
+9. Stratigraphic data series may be correlated/tuned using the “Age Scale” function in _Acycle_ based on the astronomical cycles inferred from filtering. 
+10. Other approaches are provided to decipher hidden information in the data, for example, a sedimentary noise model for stratigraphic data from marginal marine successions that are linked to sea level changes.
+
+**Steps 3-10** are commonly time-consuming, and **Steps 2-6** can be done automatically with a “mini-robot” imbedded in _Acycle_.
+
+### Read more
+Mingsong Li, Linda A. Hinnov, Lee R. Kump, 2019. Acycle: Time-series analysis software for paleoclimate research and education. Computers & Geosciences. https://doi.org/10.1016/j.cageo.2019.02.011.
