@@ -1,4 +1,22 @@
-## 1. I cannot load and save any file
+## 1. How to install the standalone version of _Acycle_?
+
+To install the stand-alone version of _Acycle_, you will need two files (assuming you use a Windows computer):
+
+### 1. Matlab Runtime 
+Matlab Runtime 2017a for Windows users (Mac users: it HAS TO be Runtime **2015b**)
+You could find all MatLab Runtime files Here: https://www.mathworks.com/products/compiler/matlab-runtime.html
+
+### 2. _Acycle_-installer
+You will find it here: Dropbox (https://www.dropbox.com/sh/t53vjs539gmixnm/AAC0BqTR0U5xghKwuVc1Iwbma?dl=0)
+or here: Baidu Cloud (https://pan.baidu.com/s/14-xRzV_-BBrE6XfyR_71Nw)
+
+Now there are two steps to install:
+* Step 1: Download and install runtime 2017a (Mac users: It has to be: **Runtime 2015b**).
+* Step 2: Install _Acycle_ using _Acycle_-installer.
+
+More details can be found here: https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#34-mac-version
+
+## 2. I cannot load and save any file
 **Q**: I have installed _Acycle_, and after running, I can see the _Acycle_ main window. However, I **cannot load and save any file**.
 
 - **A**: Please make sure that the names of your `working directory` and selected `file` contains no `SPACE` or no language other than `ENGLISH`.
@@ -8,7 +26,7 @@
 - You may change the working directory to a folder entitled "data" in one of your root directories (D: or C: disk), and rename the text file following tips above.
 
 ##
-## 2. How to set the MatLab Runtime environment variable DYLD_LIBRARY_PATH?
+## 3. How to set the MatLab Runtime environment variable DYLD_LIBRARY_PATH?
 
 You may be asked to set the **MatLab Runtime environment variable** `DYLD_LIBRARY_PATH` to install _Acycle_. 
 
