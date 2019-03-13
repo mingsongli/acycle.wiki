@@ -3,16 +3,19 @@
 To install the stand-alone version of _Acycle_, you will need two files:
 
 ### 1. Matlab Runtime 
-Matlab Runtime 2017a for Windows users (Mac users: it HAS TO be Runtime **2015b**) <br>
+- Windows Users: Matlab Runtime **2017a** <br> 
+- Mac users: it **HAS TO** be Runtime **2015b** <br>
 You could find all MatLab Runtime files here: https://www.mathworks.com/products/compiler/matlab-runtime.html
 
 ### 2. _Acycle_-installer
+- Windows Users: Acycle-Win-Installer.zip <br>
+- Mac Users: Acycle-Mac-Installer.zip <br>
 You will find it here: Dropbox (https://www.dropbox.com/sh/t53vjs539gmixnm/AAC0BqTR0U5xghKwuVc1Iwbma?dl=0) <br>
 or here: Baidu Cloud (https://pan.baidu.com/s/14-xRzV_-BBrE6XfyR_71Nw)
 
-Now there are two steps to install: <br>
-* Step 1: Download and install runtime 2017a (Mac users: It has to be: **Runtime 2015b**). <br>
-* Step 2: Install _Acycle_ using _Acycle_-installer.
+#### There are two steps to install _Acycle_: <br>
+* **Step 1:** Install Matlab Runtime <br>
+* **Step 2:** Install _Acycle_ using _Acycle_-installer
 
 More details can be found here: https://github.com/mingsongli/acycle/wiki/3.-Getting-Started#34-mac-version
 
