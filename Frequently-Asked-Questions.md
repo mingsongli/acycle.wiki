@@ -1,6 +1,6 @@
 ## 1. How to install the standalone version of _Acycle_?
 
-To install the stand-alone version of _Acycle_, you will need two files (assuming you use a Windows computer):
+To install the stand-alone version of _Acycle_, you will need two files:
 
 ### 1. Matlab Runtime 
 Matlab Runtime 2017a for Windows users (Mac users: it HAS TO be Runtime **2015b**)
