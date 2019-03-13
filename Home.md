@@ -15,11 +15,11 @@
 
     > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."
 
-* **Dr. Paul E. Olsen** (Arthur Storke Memorial Professor of Earth and Environmental Sciences of **Columbia University**; Member, National Academy of Sciences of the USA):
+* **Dr. Paul E. Olsen** (Professor of Earth and Environmental Sciences, Columbia University; Member, National Academy of Sciences of the USA):
 
     > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
 
-* **Dr. Arsenio Muñoz de la Peña** (Professor, University of Zaragoza, Spain):
+* **Dr. Arsenio Muñoz de la Peña** (Professor, Department of Analytical Chemistry, University of Zaragoza, Spain):
 
     > "Thank you very much and congratulations for the _**acycle**_ software. I am using it and it is very very useful
 and interesting."
@@ -40,6 +40,13 @@ and interesting."
     > I’ve been playing a lot with the excellent _**Acycle**_ package for Matlab that Mingsong developed. Congratulations, this is a very nice interface that simplifies a lot our work and makes it truly faster to analyse a time-series.
 
 ---
+### _Acycle_ has been used in
+*   > Li, M., Hinnov, L.A., Huang, C., Ogg, J.G., 2018. Sedimentary noise and sea levels linked to land–ocean water exchange and obliquity forcing. Nature communications 9, 1004. https://doi.org/10.1038/s41467-018-03454-y
+*   > Li, M., Kump, L.R., Hinnov, L.A., Mann, M.E., 2018. Tracking variable sedimentation rates and astronomical forcing in Phanerozoic paleoclimate proxy series with evolutionary correlation coefficients and hypothesis testing. Earth and Planetary Science Letters 501, 165-179. https://doi.org/10.1016/j.epsl.2018.08.041
+*   > Chen, G., Gang, W., Liu, Y., Wang, N., Guo, Y., Zhu, C., Cao, Q., 2019. High-resolution sediment accumulation rate determined by cyclostratigraphy and its impact on the organic matter abundance of the hydrocarbon source rock in the Yanchang Formation, Ordos Basin, China. Marine and Petroleum Geology 103, 1-11. https://doi.org/10.1016/j.marpetgeo.2019.01.044
+*   > Li, M., Huang, C., Ogg, J., Zhang, Y., Hinnov, L., Wu, H., Chen, Z.-Q., Zou, Z., 2019. Paleoclimate proxies for cyclostratigraphy: Comparative analysis using a Lower Triassic marine section in South China. Earth-Science Reviews. https://doi.org/10.1016/j.earscirev.2019.01.011
+
+---
 
 ![gui](https://github.com/mingsongli/acycleFig/blob/master/Fig.1-GUI.jpg)
 
@@ -47,7 +54,7 @@ and interesting."
 
 ![flowchart](https://github.com/mingsongli/acycleFig/blob/master/acycle-flowchart.svg)
 
-_Flowchart_
+_Flowchart of cyclostratigraphy_
 
 ## Typical procedures
 
@@ -67,4 +74,4 @@ The identification of potential astronomical signals in paleoclimate data series
 **Steps 3-10** are commonly time-consuming, and **Steps 2-6** can be done automatically with a “mini-robot” imbedded in _Acycle_.
 
 ### Read more
-Mingsong Li, Linda A. Hinnov, Lee R. Kump, 2019. Acycle: Time-series analysis software for paleoclimate research and education. Computers & Geosciences. https://doi.org/10.1016/j.cageo.2019.02.011.
+Mingsong Li, Linda A. Hinnov, Lee R. Kump, 2019. Acycle: Time-series analysis software for paleoclimate research and education. Computers & Geosciences. 127: 12-22. https://doi.org/10.1016/j.cageo.2019.02.011.
