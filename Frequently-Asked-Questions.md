@@ -79,3 +79,12 @@ These changes will not affect your current Terminal session, but they will affec
 > Read original answer by Walter Roberson on 14 Jan 2016.
 
 > https://www.mathworks.com/matlabcentral/answers/263824-mcr-with-mac-and-environment-variable 
+
+
+## 4. How to stop execution of an _Acycle_ calculation?
+
+To stop the execution of an _Acycle_ calculation, press `Ctrl + C` or `Ctrl + Break`.
+
+On Apple Macintosh platforms, you also can use `Command + . ` (the Command key and the period key).
+
+`Ctrl+C` does not always stop execution for files that run a long time.
