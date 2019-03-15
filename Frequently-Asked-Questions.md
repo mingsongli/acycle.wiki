@@ -83,7 +83,7 @@ These changes will not affect your current Terminal session, but they will affec
 
 ## 4. How to stop execution of an _Acycle_ calculation?
 
-To stop the execution of an _Acycle_ calculation, press `Ctrl + C` or `Ctrl + Break`.
+To stop the execution of an _Acycle_ calculation, go to `MatLab` main window and press `Ctrl + C` or `Ctrl + Break`.
 
 On Apple Macintosh platforms, you also can use `Command + . ` (the Command key and the period key).
 
