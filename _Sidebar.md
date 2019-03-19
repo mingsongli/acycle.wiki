@@ -70,3 +70,5 @@
 * [Insolation](https://github.com/mingsongli/acycle/wiki/Examples#example-1-insolation)
 * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/Examples#example-2-la2004-astronomical-solution-etp)
 * [Wayao Triassic](https://github.com/mingsongli/acycle/wiki/Examples#example-3-carnian-cyclostratigraphy)
+
+### [Acknowledgements](https://github.com/mingsongli/acycle/wiki/Acknowledgements)
