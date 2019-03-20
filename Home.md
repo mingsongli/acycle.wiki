@@ -2,6 +2,8 @@
 
 ### Acycle v1.0.2: time-series analysis software for paleoclimate research and education
 
+_Wiki updated on March 19, 2019_
+
 > Highlights
 > * Acycle is signal processing software for paleoclimate research and education
 > * Many of the functions are specific to cyclostratigraphy and astrochronology
