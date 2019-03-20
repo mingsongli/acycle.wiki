@@ -53,10 +53,6 @@ and interesting."
 
 ![structure](https://github.com/mingsongli/acycleFig/blob/master/Fig.2-design-201902.jpg)
 
-![flowchart](https://github.com/mingsongli/acycleFig/blob/master/acycle-flowchart.svg)
-
-_Flowchart of cyclostratigraphy_
-
 ## Typical procedures
 
 The identification of potential astronomical signals in paleoclimate data series using _Acycle_ involves the following steps: 
@@ -71,6 +67,10 @@ The identification of potential astronomical signals in paleoclimate data series
 8. Based on the wavelengths (stratigraphic thicknesses) of prominent cycles in a stratigraphic data series, and an assumed sedimentation rate, [filtering tools](https://github.com/mingsongli/acycle/wiki/4.7.6-Filtering) may be applied to isolate specific frequency bands ([example](https://github.com/mingsongli/acycle/wiki/Examples#step-8-filtering)). 
 9. Stratigraphic data series may be correlated/tuned using the [“Age Scale”](https://github.com/mingsongli/acycle/wiki/4.7.8-Age-Scale) function in _Acycle_ based on the astronomical cycles inferred from filtering ([example](https://github.com/mingsongli/acycle/wiki/Examples#step-9-age-model-and-tuning)). 
 10. Other approaches are provided to decipher hidden information in the data, for example, a [sedimentary noise model](https://github.com/mingsongli/acycle/wiki/4.7.11-Sedimentary-noise-model) for stratigraphic data from marginal marine successions that are linked to [sea level changes](https://www.nature.com/articles/s41467-018-03454-y).
+
+![flowchart](https://github.com/mingsongli/acycleFig/blob/master/acycle-flowchart.svg)
+
+_Flowchart of the cyclostratigraphic analysis in **Acycle** software_
 
 **Steps 3-10** are commonly time-consuming, and **Steps 2-6** can be done automatically with a “mini-robot” imbedded in _Acycle_.
 
