@@ -37,9 +37,9 @@ and interesting."
 * **Dr. Christian Zeeden** (IMCCE, Observatoire de Paris, France):
     > Dr. Li’s software is novel and valuable in this context, especially because it facilitates the easy application of otherwise complex calculations.
 
-* **A professor from the University of Copenhagen in Denmark**:
 
-    > I’ve been playing a lot with the excellent _**Acycle**_ package for Matlab that Mingsong developed. Congratulations, this is a very nice interface that simplifies a lot our work and makes it truly faster to analyse a time-series.
+* **Dr. Nicolas R. Thibault** (University of Copenhagen, Denmark):
+    > "I’ve been playing a lot with the excellent _**Acycle**_ package for Matlab that Mingsong developed. Congratulations, this is a very nice interface that simplifies a lot our work and makes it truly faster to analyse a time-series."
 
 ---
 ### _Acycle_ has been used in
