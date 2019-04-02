@@ -51,9 +51,33 @@ to create the file. If the file already exists or you have now created it, then 
 
 `open ~/.bashrc`
 
-This will open **TextEdit**. In **TextEdit** you can add the line
+This will open **TextEdit**.  In **TextEdit** you can add the line
 
 `export DYLD_LIBRARY_PATH=/Applications/MATLAB/MATLAB_Runtime/v90/runtime/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/sys/os/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/bin/maci64`
+
+
+<b> If it still says that the file does not exist</b>, there are still two solutions.
+
+Solution #1: in the `Terminal` window, command
+
+`nano ~/.bashrc`
+
+In **TextEdit** you can add the line
+
+`export DYLD_LIBRARY_PATH=/Applications/MATLAB/MATLAB_Runtime/v90/runtime/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/sys/os/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/bin/maci64`
+
+Solution #2:
+
+a, Make a file entitled "bashrc" using the TextEditor, you can add the line
+
+`export DYLD_LIBRARY_PATH=/Applications/MATLAB/MATLAB_Runtime/v90/runtime/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/sys/os/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/bin/maci64`
+
+b, move the file to your root folder. 
+
+c, change the file name to
+
+`.bashrc`
+
 ***
 
 
