@@ -62,7 +62,7 @@ Solution #1: in the `Terminal` window, command
 
 `nano ~/.bashrc`
 
-In **TextEdit** you can add the line
+then, you can add the line
 
 `export DYLD_LIBRARY_PATH=/Applications/MATLAB/MATLAB_Runtime/v90/runtime/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/sys/os/maci64:/Applications/MATLAB/MATLAB_Runtime/v90/bin/maci64`
 
