@@ -1,8 +1,8 @@
 ![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_1024-git.gif)
 
-### Acycle v1.0.2: time-series analysis software for paleoclimate research and education
+### Acycle v1.1: time-series analysis software for paleoclimate research and education
 
-_Wiki updated on March 19, 2019_
+_Wiki updated on April 7, 2019_
 
 > Highlights
 > * Acycle is signal processing software for paleoclimate research and education
@@ -13,7 +13,7 @@ _Wiki updated on March 19, 2019_
 ---
 ## What they say
 
-* **Dr. James Ogg** (Professor, DEPT. EARTH ,ATMOS. & PLANET. SCI., Purdue University, USA):
+* **Dr. James Ogg** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
 
     > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."
 
