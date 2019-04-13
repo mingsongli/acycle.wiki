@@ -13,11 +13,12 @@ _Wiki updated on April 13, 2019_
 ---
 ## What they say
 
-* **Dr. James Ogg** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
+![](https://www.eaps.purdue.edu/images/people/faculty/ogg1.jpg)
+* **Dr. [James Ogg](https://www.eaps.purdue.edu/people/faculty-pages/ogg.html)** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
 
     > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."
 
-* **Dr. Paul E. Olsen** (Professor of Earth and Environmental Sciences, Columbia University; Member, National Academy of Sciences of the USA):
+* **Dr. [Paul E. Olsen](https://eesc.columbia.edu/faculty/paul-e-olsen)** (Professor of Earth and Environmental Sciences, Columbia University; Member, National Academy of Sciences of the USA):
 
     > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
 
