@@ -50,6 +50,7 @@
 * [Evolutionary spectral analysis](https://github.com/mingsongli/acycle/wiki/4.7.4-Evolutionary-Spectral-Analysis)
 * [Wavelet](https://github.com/mingsongli/acycle/wiki/4.7.5-Wavelet-transform)
 * [Filtering](https://github.com/mingsongli/acycle/wiki/4.7.6-Filtering)
+* [Amplitude Modulation](https://github.com/mingsongli/acycle/wiki/4.7-Amplitude-Modulation)
 * [Build age model](https://github.com/mingsongli/acycle/wiki/4.7.7-Build-Age-Model)
 * [Age scale](https://github.com/mingsongli/acycle/wiki/4.7.8-Age-Scale)
 * [Sedimentation rate to age model](https://github.com/mingsongli/acycle/wiki/4.7.9-Sedimentary-Rate-to-Age-Model)
