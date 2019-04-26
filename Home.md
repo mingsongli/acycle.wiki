@@ -13,10 +13,31 @@ _Wiki updated on April 13, 2019_
 ---
 ## What they say
 
-![](https://www.eaps.purdue.edu/images/people/faculty/ogg1.jpg)
+<a href="https://geos.vt.edu/people/emeritus-faculty/fred-read.html">
+    <img src="https://geos.vt.edu/content/geos_vt_edu/en/people/emeritus-faculty/fred-read/jcr:content/bio-image.transform/xl-medium/image.jpg" alt="JF Read" title="J. Fred Read" width="111" height="111">
+</a>
+
+* **Dr. [J. Fred Read](https://geos.vt.edu/people/emeritus-faculty/fred-read.html)** (Emeritus Professor of Sedimentary Geology, Dept of Geosciences, Virginia Tech)
+
+    > I am writing to express my appreciation for all the hard work and thought that has gone into the development of the _Acycle_ software program.  **It is truly an amazing contribution to the geosciences community.** As someone who has spent much of the last 50 years trying to understand cyclic carbonates on shallow platforms, and having been involved with my students in some of the early work on stratigraphic modelling of the effects of Milankovitch forcing of carbonate platform stratigraphy, **I was blown away by the power of the _Acycle_ software.**
+
+    > In the old days we used in house programs from our geophysicist Cahit Coruh, and recently I have used Analyseries, kSpectra and Timefrq43, moving from Dos to Windows to Mac, jumping from one to the other to get the job done.  _Acycle_ has done away with the need for this, and I have been impressed with how very user friendly the program is – an indication of the tremendous effort and thought that has gone into putting this together.
+
+    > You should all feel very proud of this contribution.  It opens up much needed access to these powerful tools for a wide audience in the sedimentary geology and paleoclimate community.  Thanks again for all your efforts. **A really marvellous job.**
+
+
+<a href="https://www.eaps.purdue.edu/people/faculty-pages/ogg.html">
+    <img src="https://www.eaps.purdue.edu/images/people/faculty/ogg1.jpg" alt="James Ogg" title="James Ogg">
+</a>
+
 * **Dr. [James Ogg](https://www.eaps.purdue.edu/people/faculty-pages/ogg.html)** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
 
-    > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."
+    > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. **His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."**
+
+
+<a href="https://eesc.columbia.edu/faculty/paul-e-olsen">
+    <img src="https://eesc.columbia.edu/sites/default/files/styles/profile_thumb_100x150/public/bio/olsen_p.jpg?itok=X8DlX5ax" alt="Paul Olsen" title="Paul Olsen">
+</a>
 
 * **Dr. [Paul E. Olsen](https://eesc.columbia.edu/faculty/paul-e-olsen)** (Professor of Earth and Environmental Sciences, Columbia University; Member, National Academy of Sciences of the USA):
 
