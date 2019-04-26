@@ -26,6 +26,7 @@ _Wiki updated on April 13, 2019_
     > You should all feel very proud of this contribution.  It opens up much needed access to these powerful tools for a wide audience in the sedimentary geology and paleoclimate community.  Thanks again for all your efforts. **A really marvellous job.**
 
 
+
 <a href="https://www.eaps.purdue.edu/people/faculty-pages/ogg.html">
     <img src="https://www.eaps.purdue.edu/images/people/faculty/ogg1.jpg" alt="James Ogg" title="James Ogg">
 </a>
@@ -33,6 +34,7 @@ _Wiki updated on April 13, 2019_
 * **Dr. [James Ogg](https://www.eaps.purdue.edu/people/faculty-pages/ogg.html)** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
 
     > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. **His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."**
+
 
 
 <a href="https://eesc.columbia.edu/faculty/paul-e-olsen">
@@ -43,7 +45,12 @@ _Wiki updated on April 13, 2019_
 
     > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
 
-* **Dr. Arsenio Muñoz de la Peña** (Professor, Department of Analytical Chemistry, University of Zaragoza, Spain):
+
+<a href="https://www.unex.es/organizacion/servicios-universitarios/servicios/comunicacion/archivo/2012/noviembre-de-2012/5-de-noviembre-de-2012/arsenio-munoz-de-la-pena-obtiene-un-premio-del-gobierno-argentino-en-cooperacion-internacional#.XMJMspNKh24">
+    <img src="https://www.unex.es/organizacion/servicios-universitarios/servicios/comunicacion/archivo/2012/noviembre-de-2012/5-de-noviembre-de-2012/arsenio-munoz-de-la-pena-obtiene-un-premio-del-gobierno-argentino-en-cooperacion-internacional/images/arsenio.jpg/pa_thumb/imagex300x200.jpeg" alt="Arsenio Muñoz de la Peña" title="Arsenio Muñoz de la Peña" width="90" height="111">
+</a>
+
+* **Dr. [Arsenio Muñoz de la Peña](https://www.unex.es/organizacion/servicios-universitarios/servicios/comunicacion/archivo/2012/noviembre-de-2012/5-de-noviembre-de-2012/arsenio-munoz-de-la-pena-obtiene-un-premio-del-gobierno-argentino-en-cooperacion-internacional#.XMJMspNKh24)** (Professor, Department of Analytical Chemistry, University of Zaragoza, Spain):
 
     > "Thank you very much and congratulations for the _**acycle**_ software. I am using it and it is very very useful
 and interesting."
@@ -99,4 +106,4 @@ _Flowchart of the cyclostratigraphic analysis in **Acycle** software_
 **Steps 3-10** are commonly time-consuming, and **Steps 2-6** can be done automatically with a “mini-robot” imbedded in _Acycle_.
 
 ### Read more
-Mingsong Li, Linda A. Hinnov, Lee R. Kump, 2019. Acycle: Time-series analysis software for paleoclimate research and education. Computers & Geosciences. 127: 12-22. https://doi.org/10.1016/j.cageo.2019.02.011.
+Mingsong Li, Linda A. Hinnov, Lee R. Kump, 2019. _Acycle_: Time-series analysis software for paleoclimate research and education. _Computers & Geosciences_. 127: 12-22. https://doi.org/10.1016/j.cageo.2019.02.011.
