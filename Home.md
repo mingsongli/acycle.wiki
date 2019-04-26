@@ -31,7 +31,7 @@ _Wiki updated on April 13, 2019_
     <img src="https://www.eaps.purdue.edu/images/people/faculty/ogg1.jpg" alt="James Ogg" title="James Ogg">
 </a>
 
-* **Dr. [James Ogg](https://www.eaps.purdue.edu/people/faculty-pages/ogg.html)** (Professor, DEPT. EARTH, ATMOS. & PLANET. SCI., Purdue University, USA):
+* **Dr. [James Ogg](https://www.eaps.purdue.edu/people/faculty-pages/ogg.html)** (Professor, Dept. Earth, Atmos. & Planet. Sci., Purdue University, USA):
 
     > "Mingsong Li's _**Acycle**_ software enables us to quickly analyze the potential of new outcrops and boreholes, and then to determine the sedimentation rates and elapsed time. **His _**Acycle**_ software will become the standard tool for time-scale applications by all international workers."**
 
