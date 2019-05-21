@@ -17,6 +17,7 @@
 [4.5 Basic Series](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series) <br>
 * [Insolation](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#insolation)
 * [Astronomical solution](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#astronomical-solution)
+* [Signal/Noise Generator](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#signalnoise-generator-since-acycle-v12)
 * [LR04 stack](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#lr04-stack)
 * [Sine wave](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#sine-wave)
 * [White noise](https://github.com/mingsongli/acycle/wiki/4.5-Basic-Series#white-noise)
