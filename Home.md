@@ -83,9 +83,9 @@ and interesting."
 *    > _9._ Zhao, K., Du, X., Lu, Y., Xiong, S., Wang, Y., 2019. Are light-dark coupled laminae in lacustrine shale seasonally controlled? A case study using astronomical tuning from 42.2 to 45.4 Ma in the Dongying Depression, Bohai Bay Basin, eastern China. Palaeogeography, Palaeoclimatology, Palaeoecology 528, 35-49. https://doi.org/10.1016/j.palaeo.2019.04.034
 ---
 
-![gui](https://github.com/mingsongli/acycleFig/blob/master/Fig.1-GUI.jpg)
+![gui](https://github.com/mingsongli/acycleFig/blob/master/acycle1.2-GUI.png)
 
-![structure](https://github.com/mingsongli/acycleFig/blob/master/Fig.2-design-201902.jpg)
+![structure](https://github.com/mingsongli/acycleFig/blob/master/acycle1.2-design-201905.png)
 
 ## Typical procedures
 
