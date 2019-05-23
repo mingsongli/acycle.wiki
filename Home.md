@@ -45,11 +45,6 @@ _Wiki updated on May 20, 2019_
 
     > Not only is this software powerful and effective, it is also simple to use and therefore benefits researchers and at all levels within the paleoclimatology community, from novices to experts.
 
-
-<a href="https://www.unex.es/organizacion/servicios-universitarios/servicios/comunicacion/archivo/2012/noviembre-de-2012/5-de-noviembre-de-2012/arsenio-munoz-de-la-pena-obtiene-un-premio-del-gobierno-argentino-en-cooperacion-internacional#.XMJMspNKh24">
-    <img src="https://www.unex.es/organizacion/servicios-universitarios/servicios/comunicacion/archivo/2012/noviembre-de-2012/5-de-noviembre-de-2012/arsenio-munoz-de-la-pena-obtiene-un-premio-del-gobierno-argentino-en-cooperacion-internacional/images/arsenio.jpg/pa_thumb/imagex300x200.jpeg" alt="Arsenio Muñoz de la Peña" title="Arsenio Muñoz de la Peña" width="90" height="111">
-</a>
-
 * **Dr. Arsenio Muñoz Jiménez** (Department of Earth Sciences, University of Zaragoza, Spain):
 
     > "Thank you very much and congratulations for the _**acycle**_ software. I am using it and it is very very useful
