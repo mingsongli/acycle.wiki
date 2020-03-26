@@ -1,6 +1,9 @@
+## This Wiki page is somewhat out of date. Some new functions in newer versions of Acycle (say, Acycle v2.1) might not be included. Please refer to this guide, which has been updated very frequently: https://github.com/mingsongli/acycle/blob/master/doc/AC_Users_Guide.pdf
+
 ![logo](https://github.com/mingsongli/acycleFig/blob/master/default_icon_1024-git.gif)
 
 ### Acycle v1.2: time-series analysis software for paleoclimate research and education
+
 
 _Wiki updated on May 20, 2019_
 
